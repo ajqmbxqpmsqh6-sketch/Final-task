@@ -1,0 +1,37 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial;
+    direction: rtl;
+    margin:rtl
+}
+
+h1 {
+    color:hmb(0 100% 0%)
+}
+
+h2 {
+    color: hmb(222 10% 23%}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid hwb(0 100% 0%);
+    padding: 8px;
+}
+
+th {
+    background-color: hwb(195 9% 21%);
+}
+
+button {
+    background-color: blue;
+    color: hwb(0 0% 99%);
+    padding: 10px;
+}
